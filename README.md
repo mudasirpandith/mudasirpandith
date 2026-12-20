@@ -1,14 +1,14 @@
 <h1 align="center">Hi, I'm Mudasir Pandith 👋</h1>
 
 <p align="center">
-  <b>Software Engineer at <a href="https://github.com/cryptlex">@cryptlex</a></b> · Full-stack, frontend-heavy · TypeScript everywhere
+  <b>Full-Stack Software Engineer</b> · Frontend-heavy · TypeScript everywhere
 </p>
 
 <p align="center">
   <a href="https://mudasirpandith.com"><img src="https://img.shields.io/badge/Website-mudasirpandith.com-0e75b6?style=flat" alt="Website" /></a>
   <a href="https://mudasirpandith.com/blogs"><img src="https://img.shields.io/badge/Blog-Read%20articles-222?style=flat" alt="Blog" /></a>
   <a href="https://www.linkedin.com/in/mudasirpandith/"><img src="https://img.shields.io/badge/LinkedIn-mudasirpandith-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:work@mudasirpandith.com"><img src="https://img.shields.io/badge/Email-work%40mudasirpandith.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:mudasirpandith789@gmail.com"><img src="https://img.shields.io/badge/Email-mudasirpandith789%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -19,17 +19,17 @@ that feed them.
 
 ### 🛠️ What I work on
 
-- **Product dashboards.** Multi-portal React apps (admin, customer and reseller) built on TanStack
-  Router, Query, Form and Table, with type-safe API clients generated from OpenAPI.
-- **Component libraries.** A shared React component library built on React Aria, Tailwind CSS v4
-  and design tokens, documented in Storybook and tested with Vitest in a real browser.
-- **Framework migrations.** Moving a large Angular app to React, one portal at a time.
-- **Backend & integrations.** Node services with Hono, Koa and Express, payment-provider
-  integrations (Stripe, Paddle, FastSpring), Zapier apps and AWS Lambda functions.
-- **Shipping.** Docker images (down to distroless), runtime config for static Vite builds, pnpm
-  workspaces, GitHub Actions, Biome for linting and formatting.
-- **Freelance.** MVPs and business sites with Next.js and TanStack Start, backed by Postgres and
-  Drizzle. For example, [muzaffarandsons.in](https://muzaffarandsons.in).
+- **Web apps & dashboards.** React apps built on TanStack Router, Query, Form and Table, with
+  type-safe API clients generated from OpenAPI specs.
+- **Design systems.** Accessible, reusable component libraries with React Aria, Tailwind CSS and
+  design tokens, documented in Storybook and tested in a real browser.
+- **Migrations & upgrades.** Moving large codebases between frameworks and keeping tooling current
+  without breaking what ships.
+- **Backend & APIs.** Node services with Hono, Koa and Express, Postgres with Drizzle, third-party
+  and payment integrations, and serverless functions on AWS.
+- **Shipping.** Docker images (down to distroless), runtime config for static builds, pnpm
+  workspaces, GitHub Actions, and Biome for linting and formatting.
+- **MVPs.** Taking ideas from zero to a live product quickly with Next.js and TanStack Start.
 
 ### 🧰 Tech stack
 
@@ -84,7 +84,7 @@ that feed them.
 ### 🤝 Let's talk
 
 I'm open to freelance work, MVPs and consulting. The best way to reach me is
-[work@mudasirpandith.com](mailto:work@mudasirpandith.com) or [LinkedIn](https://www.linkedin.com/in/mudasirpandith/).
+[mudasirpandith789@gmail.com](mailto:mudasirpandith789@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mudasirpandith/).
 
 ⚡ Fun fact: I'm an engineer by chance.
 
