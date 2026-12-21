@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Mudasir Pandith 👋</h1>
 
 <p align="center">
-  <b>Full-Stack Software Engineer</b> · Frontend-heavy · TypeScript everywhere
+  <b>Full-Stack Software Engineer</b> · TypeScript everywhere
 </p>
 
 <p align="center">
